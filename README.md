@@ -8,4 +8,4 @@ Site da agência, em HTML, CSS, JavaScript e PHP. Não precisa de build.
 - `assets/`: estilo, script, fontes e ícone.
 
 Para publicar, envie os arquivos para a pasta `public_html` de uma hospedagem com PHP e envio de e-mail.
-O GitHub Pages mostra as páginas, mas não executa o `contact.php`, então o formulário não envia por lá.
+No GitHub Pages o `contact.php` não roda. Lá, o formulário usa o Web3Forms: preencha `formKey` no `config.js`.
