@@ -107,7 +107,8 @@ footer .fine{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line)
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 /* portfolio */
 .jump{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2.2rem}.jump a{background:var(--panel);color:#fff;font-weight:700;text-decoration:none;padding:.7rem 1.2rem;border-radius:99px;border:1px solid var(--line)}.jump a:hover{border-color:var(--lime)}
-.client:nth-of-type(odd){background:var(--panel)}
+.client:nth-of-type(even),.concepts{background:var(--panel)}.concepts+.client{background:none}
+.concepts article{margin-top:3.6rem}.concepts h3{font-size:1.6rem;margin-bottom:.5rem}.concepts article p{margin-bottom:1.3rem;max-width:72ch}
 .client .did{margin-top:1.1rem}.client h3{font-size:1.4rem;margin:3.2rem 0 1.2rem}
 .shots{display:flex;flex-wrap:wrap;gap:.9rem}.shots::after{content:"";flex:999 1 0}
 .shots a{flex:calc(var(--r)*10) 1 calc(var(--r)*var(--h));max-width:calc(var(--r)*var(--h)*1.35);border-radius:8px;overflow:hidden;background:#fff}
